@@ -21,4 +21,5 @@ Division of work:
 | Pham Tran Minh Anh | Designed the finite state machine and scheduling and direction logic for elevator controller system |
 | Nguyen Nhat Viet Ha | Designed the finite state machine and scheduling and direction logic for elevator controller system |
 | Pham Gia Nghi | Designed the finite state machine and scheduling and direction logic for elevator controller system |  
+
 All the design work also includes the Verilog design of the corresponding part.
