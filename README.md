@@ -7,7 +7,7 @@ The schematic design is also available on: [https://www.rapidrtl.com/](https://w
 The demonstration scripts of Elevator Controller use Python/Cocotb/Pygames.  
 Usage:
 ```
-Install requirements.txt
+pip install -r requirements.txt
 python run_sim.py  
 ```
 Division of work:
