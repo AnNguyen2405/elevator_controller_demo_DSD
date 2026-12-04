@@ -13,7 +13,7 @@ python run_sim.py
 Division of work:
 
 | Name | Work |
-| --- | --- | --- |
+| --- | --- |
 | Nguyen Thanh An | Designed the GUI testbench(es) for elevator controller system |
 | Nguyen Minh Phu | Designed the error states and combined all parts together |
 | Nguyen Duc Trung | Designed floor counter and timer logic for elevator controller system |
